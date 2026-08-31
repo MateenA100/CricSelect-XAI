@@ -8,7 +8,7 @@ This repository is one of three that make up the full project:
 |---|---|
 | **[CricSelect-XAI](.)** *(this repo)* | The pipeline — every notebook that turns raw ball-by-ball data into the frozen artifacts the dashboard serves |
 | [CricSelect-XAI-Backend](https://github.com/MateenA100/CricSelect-XAI-Backend) | The Flask API — imports `ilp_team_selector_module` and `knn_recommender_module` from this repo directly, and serves the frozen artifacts these notebooks produce |
-| [CricSelect-XAI-Fronted](https://github.com/MateenA100/CricSelect-XAI-Fronted) | The React/Vite dashboard that visualises everything below |
+| [CricSelect-XAI-Frontend](https://github.com/MateenA100/CricSelect-XAI-Frontend) | The React/Vite dashboard that visualises everything below |
 
 **Every notebook is provided with its saved cell outputs intact** — every table, chart and printed metric can be read directly in GitHub's notebook viewer without installing anything or re-running a single cell. Re-execution is only necessary to regenerate results from scratch (see [Reproducing a run](#reproducing-a-run)).
 
@@ -121,7 +121,7 @@ Notebook 23                → guarded hybrid Llama wording, gated by automatic 
                                           ▼
                     CricSelect-XAI-Backend reads every frozen artifact from data/,
                     and imports ilp_team_selector_module + knn_recommender_module
-                    from this repo directly, to serve the CricSelect-XAI-Fronted dashboard.
+                    from this repo directly, to serve the CricSelect-XAI-Frontend dashboard.
 ```
 
 ## Methodological guardrails baked into the code
